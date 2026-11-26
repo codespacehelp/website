@@ -22,7 +22,7 @@ Deployment: Push to `master` branch auto-deploys to Netlify.
 
 - **Framework**: 11ty v3 with Liquid templating (ES modules)
 - **Styling**: Plain CSS in `static/css/` — design system + main + tabs
-- **Fonts**: BBB Manifont Grotesk (body, local in `static/fonts/`), IBM Plex Mono (headings/code) via Google Fonts
+- **Fonts**: BBB Manifont Grotesk (body, local in `static/fonts/`), EB Garamond (headings/code) via Google Fonts
 - **Hosting**: Netlify with Node 20
 
 ### Key Directories

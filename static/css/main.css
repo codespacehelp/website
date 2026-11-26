@@ -35,7 +35,7 @@ h3 {
 
 code,
 .form__button {
-    font-family: var(--font-detail, 'IBM Plex Mono', monospace);
+    font-family: var(--font-detail, 'EB Garamond', serif);
 }
 
 /* Markdown content headings — sized below the page title (text-H / --font-size-xl) */
@@ -166,7 +166,7 @@ section .inner {
     border-bottom: 1px solid #fff !important;
     width: 100%;
     font-size: 16px;
-    font-family: var(--font-detail, 'IBM Plex Mono', monospace);
+    font-family: var(--font-detail, 'EB Garamond', serif);
     margin: 0;
     margin-top: 0.5rem;
     padding: 4px 10px;
